@@ -65,6 +65,8 @@
     "explorer.fileNesting.enabled": true,
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj",
+        "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "prototype_v0.0.0.sln"
+    "dotnet.defaultSolution": "Prototipo-game.slnx",
+    "dotnet.enableWorkspaceBasedDevelopment": false
 }
