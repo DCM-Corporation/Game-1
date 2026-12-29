@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "ProyectoMultiverso2D.slnx",
+    "dotnet.defaultSolution": "Prototipo-game.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

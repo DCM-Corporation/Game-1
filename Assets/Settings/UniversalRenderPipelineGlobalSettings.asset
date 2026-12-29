@@ -79,7 +79,7 @@ MonoBehaviour:
       - rid: 5198069244851650565
       - rid: 8283164531539050496
       - rid: 8283164531539050497
-      - rid: 1355672014078869507
+      - rid: 2317644701050863619
     m_RuntimeSettings:
       m_List: []
   m_AssetVersion: 14
@@ -105,7 +105,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 1355672014078869507
+    - rid: 2317644701050863619
       type: {class: URPLightFalloffSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 1
